@@ -1,0 +1,22 @@
+.updated {
+  animation: flash 0.5s ease;
+}
+
+
+.item {
+  padding: 4px 8px;
+  margin: 2px 0;
+  background: #1f2937;
+  border-radius: 6px;
+  color: white;
+}
+
+@keyframes flash {
+  0% {
+    background-color: yellow;
+  }
+
+  100% {
+    background-color: transparent;
+  }
+}

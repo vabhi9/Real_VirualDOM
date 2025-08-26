@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real DOM (Simulated in Vanilla JS)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div>
+        <h2 class="heading">Real DOM (Simulated)</h2>
+        <input id="input-field" type="text" placeholder="Type something..." class="inputField" />
+        <p id="time-display" class="time-text"><span>Update Time: 0 ms</p>
+        <div id="real-dom-container"></div>
+    </div>
+
+    <script src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+    <script>
+        const { animate, scroll } = Motion
+    </script>
+</body>
+
+</html>
